@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes réalisations E5 | Portfolio BTS SIO SISR</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fa;
+      color: #172033;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #101d35;
+      color: white;
+      padding: 25px 8%;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      padding: 75px 8% 55px;
+      background: #e8eef8;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin-top: 15px;
+    }
+
+    h1 {
+      font-size: 38px;
+      line-height: 1.2;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      color: #173b70;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 45px 20px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: white;
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid #e1e6ef;
+      box-shadow: 0 5px 18px rgba(20, 40, 70, 0.06);
+    }
+
+    .project p {
+      margin: 12px 0 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e7effc;
+      color: #24518d;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .project a {
+      color: #245ca5;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .project a:hover {
+      text-decoration: underline;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 35px;
+      color: #245ca5;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #101d35;
+      color: white;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <strong>Portfolio BTS SIO — SISR</strong>
+    <div>
+      <a href="index.html">Accueil</a>
+      <a href="projets.html">E5</a>
+      <a href="e6.html">E6</a>
+      <a href="veille.html">Veille</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Mes réalisations professionnelles E5</h1>
+  <p>
+    Cette page présente trois réalisations effectuées dans le cadre
+    de mon alternance à la Fondation Saint Jean de Dieu.
+    Elles illustrent mes compétences en administration systèmes
+    et réseaux, support informatique et gestion d'infrastructure.
+  </p>
+</section>
+
+<main>
+  <section class="projects">
+
+    <article class="project">
+      <span class="tag">Réseau et support</span>
+      <h2>01 — Incident Wi-Fi</h2>
+      <p>
+        Gestion d'un incident réseau consécutif à une mise à jour
+        Windows ayant perturbé l'accès au Wi-Fi administrateur
+        et aux ressources internes.
+      </p>
+      <a href="#incident">Présentation du projet</a>
+    </article>
+
+    <article class="project">
+      <span class="tag">Administration systèmes</span>
+      <h2>02 — Comptes et habilitations</h2>
+      <p>
+        Gestion des comptes utilisateurs, des groupes de sécurité,
+        des droits d'accès et réorganisation de listes de diffusion
+        dans l'environnement Active Directory et Microsoft 365.
+      </p>
+      <a href="#comptes">Présentation du projet</a>
+    </article>
+
+    <article class="project">
+      <span class="tag">Infrastructure réseau</span>
+      <h2>03 — Déploiement réseau</h2>
+      <p>
+        Participation à la préparation, à l'organisation et au suivi
+        d'un chantier d'agrandissement et de rénovation
+        d'une infrastructure réseau.
+      </p>
+      <a href="#infrastructure">Présentation du projet</a>
+    </article>
+
+  </section>
+
+  <section id="incident" style="margin-top:60px">
+    <h2>01 — Gestion d'un incident Wi-Fi</h2>
+    <p>
+      Identification du problème, analyse de son origine,
+      intervention sur les postes concernés et suivi
+      du rétablissement du service.
+    </p>
+  </section>
+
+  <section id="comptes" style="margin-top:45px">
+    <h2>02 — Gestion des comptes et habilitations</h2>
+    <p>
+      Administration des comptes et des autorisations,
+      création de groupes et automatisation de certaines
+      opérations avec PowerShell.
+    </p>
+  </section>
+
+  <section id="infrastructure" style="margin-top:45px">
+    <h2>03 — Préparation et suivi d'une infrastructure réseau</h2>
+    <p>
+      Participation aux réunions de chantier, inventaire
+      des prises réseau, tests de connectivité et suivi
+      des anomalies avec les prestataires.
+    </p>
+  </section>
+
+  <a class="back" href="index.html">← Retour à l'accueil</a>
+</main>
+
+<footer>
+  <p>Portfolio BTS SIO — Option SISR</p>
+</footer>
+
+</body>
+</html>
