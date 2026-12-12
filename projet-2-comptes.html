@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet 2 - Gestion des comptes | Portfolio BTS SIO SISR</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6fa;
+      color: #172033;
+      line-height: 1.7;
+    }
+    header {
+      background: #10233f;
+      color: white;
+      padding: 22px 8%;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-right: 22px;
+    }
+    main {
+      max-width: 950px;
+      margin: 45px auto;
+      padding: 0 22px;
+    }
+    .hero, section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.05);
+    }
+    h1, h2 { color: #163d70; }
+    .tag {
+      display: inline-block;
+      background: #e8f1ff;
+      color: #24558e;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin: 4px;
+      font-size: .9rem;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #667085;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <strong>Portfolio BTS SIO — SISR</strong>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="projets.html">E5</a>
+    <a href="e6.html">E6</a>
+    <a href="veille.html">Veille</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <span class="tag">Projet E5</span>
+    <span class="tag">Administration systèmes</span>
+    <h1>Gestion des comptes et des habilitations des vacataires</h1>
+    <p>
+      Organisation des accès informatiques, gestion des comptes
+      utilisateurs et accompagnement des professionnels dans
+      l'utilisation des outils numériques.
+    </p>
+  </div>
+
+  <section>
+    <h2>1. Contexte professionnel</h2>
+    <p>
+      Dans le cadre de mon alternance à la Fondation Saint Jean de Dieu,
+      j'ai participé à la gestion des comptes utilisateurs et des droits
+      d'accès aux ressources informatiques.
+    </p>
+    <p>
+      Le fonctionnement de certains établissements nécessitait une
+      organisation adaptée des accès pour les salariés permanents
+      et les vacataires.
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Problématique</h2>
+    <p>
+      Comment organiser les comptes et les habilitations des vacataires
+      afin de leur permettre d'accéder aux ressources nécessaires
+      à leur activité, tout en facilitant l'administration informatique ?
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Objectifs</h2>
+    <ul>
+      <li>Organiser les comptes utilisateurs selon les besoins des services.</li>
+      <li>Adapter les droits d'accès aux fonctions des utilisateurs.</li>
+      <li>Gérer les groupes et les unités d'organisation dans Active Directory.</li>
+      <li>Réorganiser certaines listes de diffusion.</li>
+      <li>Accompagner les utilisateurs dans la prise en main des outils.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Travaux réalisés</h2>
+    <h3>Gestion des comptes Active Directory</h3>
+    <ul>
+      <li>Création et suppression de comptes utilisateurs.</li>
+      <li>Organisation des comptes dans les unités d'organisation (OU).</li>
+      <li>Gestion des groupes de sécurité.</li>
+      <li>Attribution des droits d'accès aux dossiers partagés selon les besoins des postes.</li>
+    </ul>
+
+    <h3>Administration Microsoft 365</h3>
+    <ul>
+      <li>Gestion de groupes et de listes de diffusion.</li>
+      <li>Administration de certains paramètres depuis le portail Microsoft 365.</li>
+      <li>Réorganisation de listes destinées aux familles et aux tuteurs.</li>
+    </ul>
+
+    <h3>Automatisation avec PowerShell</h3>
+    <p>
+      J'ai utilisé un script PowerShell pour créer et alimenter
+      deux nouvelles listes de diffusion dans Exchange Online
+      à partir d'un fichier CSV.
+    </p>
+    <p>
+      Le traitement comprenait notamment l'import des données,
+      la vérification des adresses, la création des groupes,
+      l'ajout des membres et la génération d'un rapport.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Accompagnement des utilisateurs</h2>
+    <p>
+      J'ai également participé à des sessions de formation en petits
+      groupes, organisées chaque semaine selon les roulements des équipes.
+      Chaque session accueillait environ 5 à 15 personnes.
+    </p>
+    <p>
+      Les formations portaient notamment sur la connexion à Windows,
+      la messagerie, les outils informatiques et l'utilisation
+      des identifiants.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Environnement technique</h2>
+    <div>
+      <span class="tag">Windows Server</span>
+      <span class="tag">Active Directory</span>
+      <span class="tag">Microsoft 365</span>
+      <span class="tag">Exchange Online</span>
+      <span class="tag">PowerShell</span>
+      <span class="tag">CSV</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>7. Résultats et bilan</h2>
+    <p>
+      Cette organisation a facilité la gestion des comptes et des
+      habilitations. Les utilisateurs ont bénéficié d'un accompagnement
+      à la prise en main des outils. Les demandes de réinitialisation
+      de mots de passe ont fortement diminué après les formations.
+    </p>
+    <p>
+      Ce projet m'a permis de développer mes compétences en administration
+      des systèmes, gestion des identités, automatisation et assistance
+      aux utilisateurs.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Compétences mobilisées</h2>
+    <ul>
+      <li>Gérer le patrimoine informatique.</li>
+      <li>Répondre aux incidents et aux demandes d'assistance.</li>
+      <li>Développer la présence en ligne de l'organisation.</li>
+      <li>Travailler en mode projet.</li>
+      <li>Mettre à disposition des utilisateurs un service informatique.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>9. Preuves et annexes</h2>
+    <p>
+      Des éléments anonymisés pourront être ajoutés pour illustrer
+      le travail réalisé : extrait de script PowerShell, exemple
+      de fichier CSV fictif et captures d'écran expurgées de toute
+      information confidentielle.
+    </p>
+  </section>
+
+  <p><a href="projets.html">← Retour à la page des projets E5</a></p>
+</main>
+
+<footer>
+  Portfolio BTS SIO — Option SISR
+</footer>
+
+</body>
+</html>
