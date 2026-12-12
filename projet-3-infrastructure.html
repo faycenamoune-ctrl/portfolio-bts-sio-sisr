@@ -1,241 +1,57 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projet 3 - Infrastructure réseau | Portfolio BTS SIO SISR</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f6fa;
-      color: #202b3c;
-      line-height: 1.7;
-    }
-
-    header {
-      background: #10233f;
-      color: white;
-      padding: 45px 20px;
-      text-align: center;
-    }
-
-    header p {
-      color: #cbd8e8;
-    }
-
-    main {
-      max-width: 950px;
-      margin: 35px auto;
-      padding: 0 20px;
-    }
-
-    section {
-      background: white;
-      padding: 25px;
-      margin-bottom: 22px;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-    }
-
-    h2 {
-      color: #174b83;
-      margin-top: 0;
-    }
-
-    a {
-      color: #1769aa;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 25px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #667085;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projet 3 – Contrôle et suivi du déploiement d’une infrastructure réseau</title>
+<style>
+:root{--fg:#1d1d1f;--bg:#fff;--mute:#6e6e73;--line:#d2d2d7;--acc:#0066cc}
+@media(prefers-color-scheme:dark){:root{--fg:#f5f5f7;--bg:#111;--mute:#a1a1a6;--line:#38383a;--acc:#4da3ff}}
+body{font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:0 auto;padding:2rem 1.25rem 4rem;color:var(--fg);background:var(--bg)}
+nav{display:flex;gap:1.25rem;font-size:.9rem;margin-bottom:2rem}
+a{color:var(--acc)}
+h1{font-size:1.8rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:2.2rem 0 .5rem;padding-top:1rem;border-top:1px solid var(--line)}
+.sub{color:var(--mute);margin:0 0 1.5rem}
+li{margin:.3rem 0}
+.note{border-left:3px solid var(--line);padding:.2rem 1rem;color:var(--mute)}
+</style>
 </head>
-
 <body>
+<nav><a href="projets.html">← Projets E5</a><a href="index.html">Accueil</a></nav>
+<h1>Projet 3 – Contrôle et suivi du déploiement d’une infrastructure réseau</h1>
+<p class="sub">Travailler en mode projet et gérer le patrimoine informatique · Alternance, Fondation Saint Jean de Dieu</p>
 
-<header>
-  <p>PORTFOLIO BTS SIO — OPTION SISR</p>
-  <h1>Projet 3 — Infrastructure réseau</h1>
-  <p>Préparation, organisation et suivi du déploiement d'une infrastructure réseau</p>
-</header>
+<h2>1. Contexte</h2>
+<p>Un établissement de la Fondation fait l’objet d’un important chantier d’agrandissement et de rénovation, prévu sur environ trois ans. De nouveaux étages et espaces sont construits et les locaux existants sont rénovés. L’infrastructure informatique est réorganisée : déplacement de baies de brassage, installation de nouvelles baies et déploiement de nouvelles prises RJ45. Les intervenants sont la direction du site, les chefs de chantier, les prestataires et l’équipe informatique. Certaines zones sont terminées, d’autres travaux se poursuivent.</p>
 
-<main>
+<h2>2. Besoin</h2>
+<p>Identifier de façon fiable chaque prise RJ45, garantir un brassage cohérent avec les ports des switchs et faciliter la maintenance. Critère de réussite : toutes les prises de la zone terminée fonctionnent et sont retrouvables dans l’inventaire.</p>
 
-  <a class="back" href="projets.html">← Retour aux projets E5</a>
+<h2>3. Solution retenue</h2>
+<p>Une nomenclature de repérage des prises (de type PRISE-01, PRISE-02…), définie avec mon responsable, et un inventaire qui relie chaque prise à son emplacement, à sa baie, à son switch et à son port.</p>
 
-  <section>
-    <h2>1. Contexte professionnel</h2>
-    <p>
-      Dans le cadre d'un chantier d'agrandissement et de rénovation
-      d'un établissement de la Fondation Saint Jean de Dieu,
-      j'ai participé à la préparation et au suivi de la mise en place
-      de l'infrastructure réseau des nouveaux espaces.
-    </p>
-    <p>
-      Ce projet impliquait plusieurs intervenants, notamment les
-      responsables de l'établissement, les équipes de chantier
-      et les prestataires chargés des installations techniques.
-    </p>
-  </section>
+<h2>4. Mise en œuvre</h2>
+<ul>
+<li><strong>Organisation avec mon responsable.</strong> J’étais sur le terrain et je relevais ce qui manquait ou posait problème. J’en faisais part à mon responsable, plus expérimenté sur les aspects techniques et sur les types de câblage. Nous en débattions, puis je remontais les informations lors des réunions avec la direction, les chefs de chantier et les prestataires.</li>
+<li>Participation à la réflexion sur l’emplacement des prises et des locaux techniques, en fonction de l’organisation prévue des bureaux.</li>
+<li>Inventaire papier des prises RJ45 en parcourant les bureaux : numéro, emplacement, baie, switch et port.</li>
+<li>Test de chaque prise avec mon ordinateur, pour écarter un problème côté poste, et identification des prises non fonctionnelles.</li>
+<li>Vérification de la correspondance entre prise, brassage et port du switch, avec le prestataire concerné.</li>
+<li>Brassage initial réalisé en amont, puis brassage de certaines prises au fur et à mesure de leur activation.</li>
+<li>Remontée des anomalies de nomenclature et de brassage aux prestataires, et suivi des corrections en réunion de chantier.</li>
+<li><strong>Cas du local technique en sous-sol.</strong> Le technicien présent sur site n’avait pas accès au réseau local, car la prise n’était pas reliée à la baie à cause des travaux. Cette zone avait été oubliée et son accès était peu évident. Je l’ai signalée, puis nous avons dû rebrasser au fur et à mesure pour rétablir la liaison, afin que les techniciens puissent consulter leurs tickets et leurs e-mails.</li>
+</ul>
+<p><strong>Mon apport personnel :</strong> repérage des prises, tests et contrôles, brassage de prises au fur et à mesure de leur activation, suivi technique des liaisons avec l’appui d’un électricien, documentation, et échanges avec les prestataires (sur place et par e-mail) et les responsables concernés. Le tirage des câbles était assuré par l’électricien chargé du câblage.</p>
 
-  <section>
-    <h2>2. Problématique</h2>
-    <p>
-      Il était nécessaire de s'assurer que les prises réseau,
-      les raccordements et les équipements associés correspondaient
-      aux besoins des futurs espaces de travail.
-    </p>
-    <p>
-      Il fallait également repérer les anomalies de raccordement,
-      les prises non fonctionnelles et les éventuels oublis
-      afin de permettre leur correction avant la mise en service.
-    </p>
-  </section>
+<h2>5. Recette</h2>
+<p>Tests prise par prise, puis contrôle de la correspondance avec le brassage. Toutes les anomalies identifiées dans la zone terminée ont été corrigées.</p>
 
-  <section>
-    <h2>3. Objectifs du projet</h2>
-    <ul>
-      <li>Participer à l'organisation de l'infrastructure réseau.</li>
-      <li>Recenser et identifier les prises RJ45.</li>
-      <li>Associer les prises aux baies et aux équipements réseau.</li>
-      <li>Contrôler le fonctionnement des prises installées.</li>
-      <li>Signaler les anomalies aux prestataires concernés.</li>
-      <li>Suivre les corrections jusqu'à leur résolution.</li>
-    </ul>
-  </section>
+<h2>6. Bilan</h2>
+<p><strong>Compétences mobilisées :</strong> participer à un projet d’infrastructure, documenter une infrastructure, diagnostiquer un problème de connectivité, coordonner des prestataires, communiquer en réunion de projet.</p>
+<p><strong>Enseignement :</strong> une infrastructure doit être fonctionnelle, mais aussi organisée, documentée et maintenable.</p>
+<p><strong>Limite :</strong> l’inventaire est sur papier, donc plus difficile à tenir à jour.</p>
 
-  <section>
-    <h2>4. Travaux réalisés</h2>
-
-    <h3>Participation aux réunions de chantier</h3>
-    <p>
-      J'ai participé à des réunions avec les responsables de
-      l'établissement et les prestataires afin de suivre l'avancement
-      des travaux et d'échanger sur les besoins liés au réseau :
-      emplacement des prises, organisation des bureaux et locaux
-      techniques.
-    </p>
-
-    <h3>Inventaire des prises réseau</h3>
-    <p>
-      J'ai réalisé un inventaire sur papier permettant de relever
-      les informations associées aux prises RJ45 :
-    </p>
-    <ul>
-      <li>Numéro ou identification de la prise.</li>
-      <li>Emplacement précis dans le bâtiment.</li>
-      <li>Baie de brassage correspondante.</li>
-      <li>Switch et port physique associé.</li>
-    </ul>
-
-    <h3>Tests et vérifications</h3>
-    <p>
-      À l'aide d'un ordinateur, j'ai effectué des tests sur les prises
-      réseau afin de vérifier leur fonctionnement et de repérer
-      les prises qui ne permettaient pas d'obtenir une connexion.
-    </p>
-    <p>
-      J'ai également participé au contrôle de la correspondance
-      entre les prises, le brassage et les ports des équipements réseau.
-    </p>
-
-    <h3>Signalement et suivi des anomalies</h3>
-    <p>
-      Plusieurs anomalies ont été identifiées : prises non
-      fonctionnelles, erreurs de nomenclature, incohérences de
-      brassage et zones oubliées lors de l'installation.
-    </p>
-    <p>
-      J'ai notamment repéré un local technique dans lequel
-      certaines prises n'avaient pas été raccordées.
-    </p>
-    <p>
-      Ces anomalies ont été remontées lors des réunions de suivi
-      afin que les prestataires puissent intervenir et effectuer
-      les corrections nécessaires.
-    </p>
-  </section>
-
-  <section>
-    <h2>5. Environnement technique</h2>
-    <ul>
-      <li>Infrastructure réseau Ethernet.</li>
-      <li>Prises réseau RJ45.</li>
-      <li>Baies de brassage.</li>
-      <li>Commutateurs réseau (switchs).</li>
-      <li>Ordinateur portable pour les tests de connectivité.</li>
-      <li>Inventaire et relevés réalisés sur papier.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>6. Résultats obtenus</h2>
-    <p>
-      Les vérifications ont permis d'identifier les anomalies
-      présentes dans la zone concernée et de les transmettre
-      aux prestataires pour correction.
-    </p>
-    <p>
-      À la fin du suivi de cette zone, les anomalies identifiées
-      avaient été corrigées. Les installations pouvaient ainsi
-      correspondre aux besoins réseau prévus pour les espaces concernés.
-    </p>
-  </section>
-
-  <section>
-    <h2>7. Compétences mobilisées</h2>
-    <ul>
-      <li>Participer à l'évolution d'une infrastructure réseau.</li>
-      <li>Recenser et documenter les équipements réseau.</li>
-      <li>Réaliser des tests de connectivité.</li>
-      <li>Identifier et signaler des dysfonctionnements.</li>
-      <li>Communiquer avec différents intervenants techniques.</li>
-      <li>Assurer le suivi des anomalies et des corrections.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>8. Documents et preuves à ajouter</h2>
-    <ul>
-      <li>Exemple anonymisé de l'inventaire des prises RJ45.</li>
-      <li>Photographie anonymisée d'une baie de brassage.</li>
-      <li>Photographie d'une prise réseau installée.</li>
-      <li>Exemple de suivi des anomalies et corrections.</li>
-    </ul>
-    <p>
-      Les documents et photographies devront être anonymisés
-      et ne contenir aucune information confidentielle
-      de l'établissement.
-    </p>
-  </section>
-
-  <a class="back" href="projets.html">← Retour aux projets E5</a>
-
-</main>
-
-<footer>
-  Portfolio BTS SIO — Option SISR
-</footer>
-
+<p class="note">Documents d’appui (extrait anonymisé de l’inventaire papier, schémas) : à venir.</p>
 </body>
 </html>
